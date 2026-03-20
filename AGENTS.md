@@ -7,7 +7,7 @@
 ## Project Identity
 
 **Name:** humanity-reclaim-the-future-skill
-**Author:** Alessio Ballarin — astronomer, systems administrator, civic activist
+**Author:** An AI and me - Alessio Ballarin — astronomer, systems administrator, civic activist
 **Movement:** Reclaim the Future — AI for People, Not Profit
 **License:** CC BY 4.0
 
